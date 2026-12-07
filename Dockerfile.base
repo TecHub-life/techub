@@ -4,8 +4,8 @@ ARG RUBY_TAG=${RUBY_VERSION}-slim
 
 FROM ${RUBY_BASE}:${RUBY_TAG}
 
-ARG IMAGEMAGICK_VERSION=7.1.1-32
-ARG IMAGEMAGICK_SHA256
+ARG IMAGEMAGICK_VERSION=7.1.2-37
+ARG IMAGEMAGICK_SHA256=197726f9d5834a74efcf31846edcada92ff9a939045916c1a2b267d5830fadb0
 
 # Install base packages (include build tools so dev gems can compile in compose)
 RUN apt-get update -qq && \
